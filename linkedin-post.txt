@@ -1,0 +1,15 @@
+Excited to share my first cybersecurity project: **Threat Model and Secure Configuration**.
+
+For this beginner-friendly project, I created a threat model for a fictional Student Portal and explored how to identify security risks before they become incidents.
+
+What I worked on:
+• Mapped users, application components, data flows and trust boundaries.
+• Used the STRIDE framework to identify possible threats.
+• Created a risk register and prioritized risks based on likelihood and impact.
+• Recommended defensive controls such as strong authentication, access control, parameterized queries, HTTPS, secure sessions, backups and audit logging.
+
+This project helped me understand how threat modelling supports a proactive security mindset and how security controls can be prioritized based on risk.
+
+I’m looking forward to learning more about application security and cybersecurity.
+
+#CyberSecurity #ThreatModeling #STRIDE #ApplicationSecurity #InfoSec #LearningByDoing
